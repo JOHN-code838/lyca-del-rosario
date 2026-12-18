@@ -157,21 +157,21 @@
         </div>
 
         <div class="projects__grid">
- 
+          <article class="project-card reveal reveal-delay-2">
             <div class="project__thumb">
-  <img
-    src="Images/portfolio-preview.png"
-    alt="Personal Developer Portfolio website preview"
-    loading="lazy"
-    class="project__image"
-  />
-</div>
+              <img
+                src="Images/portfolio-preview.png"
+                alt="Personal Developer Portfolio website preview"
+                loading="lazy"
+                class="project__image"
+              />
+            </div>
             <div class="project__content">
               <span class="project__tag project__tag--category">Personal Project</span>
               <h3 class="project__title">Personal Developer Portfolio</h3>
               <p class="project__description">
                 A responsive personal portfolio website showcasing my introduction, technical skills,
-                projects, and contact information. Built from scratch with vanilla HTML, CSS, and JavaScript”
+                projects, and contact information. Built from scratch with vanilla HTML, CSS, and JavaScript,
                 featuring smooth scroll animations, a mobile-friendly navigation, and a fully responsive layout.
               </p>
               <div class="project__tags">
@@ -184,7 +184,7 @@
           </article>
 
           <!--
-            Template for future projects â€” copy, paste, and fill in:
+            Template for future projects - copy, paste, and fill in:
 
             <article class="project-card reveal">
               <div class="project__thumb">
@@ -218,9 +218,9 @@
         <!-- Category Filters -->
         <div class="achievements__filters reveal reveal-delay-2" role="tablist" aria-label="Achievement categories">
           <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
-          <button class="filter-btn" role="tab" aria-selected="false" data-filter="frontend">Frontend</button>
-          <button class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Tools &amp; Workflow</button>
-          <button class="filter-btn" role="tab" aria-selected="false" data-filter="backend">Backend</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="academics">Academics</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="journalism">Journalism</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="leadership">Leadership &amp; Honors</button>
         </div>
 
 <!-- Achievements Grid -->
@@ -322,7 +322,7 @@
         <button class="lightbox__close" aria-label="Close certificate view">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
         </button>
-        <img class="lightbox__image" src="" alt="" />
+        <img class="lightbox__image" alt="" />
       </div>
     </div>
 
@@ -332,7 +332,7 @@
         <div class="contact__info reveal reveal-delay-1">
           <h2 class="section__title">Get in <span class="section__title-accent">Touch</span></h2>
           <p class="contact__description">
-            Have a question, an opportunity, or just want to say hi? My inbox is always open”
+            Have a question, an opportunity, or just want to say hi? My inbox is always open &mdash;
             I'll get back to you as soon as I can.
           </p>
 
@@ -386,7 +386,6 @@
               </div>
               <div class="form__group">
                 <label for="subject" class="form__label">Subject</label>
-                <label for="subject" class="sr-only" hidden></label>
                 <input type="text" id="subject" name="subject" class="form__input" placeholder="Subject" />
               </div>
             </div>

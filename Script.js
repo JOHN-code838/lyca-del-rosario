@@ -239,7 +239,7 @@
   const closeLightbox = () => {
     if (!lightbox) return;
     lightbox.removeAttribute('open');
-    lightboxImage.src = '';
+    lightboxImage.removeAttribute('src');
     lightboxImage.alt = '';
     document.body.style.overflow = '';
     if (lastFocusedElement) {
