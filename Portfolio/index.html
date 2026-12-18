@@ -1,0 +1,429 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lyca Cavs Del Rosario | Aspiring Full-Stack Developer</title>
+  <meta name="description" content="Aspiring Full-Stack Developer building modern, responsive, and user-friendly web applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header" id="header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#hero" class="nav__logo" aria-label="Home">
+        <img src="Images/Lyca%20profile.jpg" alt="Lyca Cavs Del Rosario" class="nav__logo-img" />
+      </a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Toggle navigation menu">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <ul class="nav__menu" id="primary-menu" role="menubar">
+        <li role="none"><a href="#hero" class="nav__link" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav__link" role="menuitem">About</a></li>
+        <li role="none"><a href="#skills" class="nav__link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav__link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#achievements" class="nav__link" role="menuitem">Awards</a></li>
+        <li role="none"><a href="#contact" class="nav__link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <div class="nav__backdrop" aria-hidden="true"></div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content reveal reveal-delay-1">
+          <span class="hero__badge">Aspiring Full-Stack Developer</span>
+          <h1 class="hero__title">
+            Hi, I'm <span class="hero__name">Lyca Cavs Del Rosario</span>
+          </h1>
+          <p class="hero__description">
+            I'm a passionate developer who enjoys building modern, responsive, and user-friendly web applications.
+            Continuously learning new technologies and improving my programming skills.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary">Get in Touch</a>
+            <a href="#projects" class="btn btn--outline">View Projects</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__number">1</span>
+              <span class="stat__label">Project Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">5+</span>
+              <span class="stat__label">Core Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">100%</span>
+              <span class="stat__label">Dedicated to Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal-delay-2">
+          <div class="hero__photo-wrapper" aria-hidden="true">
+            <div class="hero__photo-ring"></div>
+            <div class="hero__photo-glow"></div>
+            <div class="hero__photo-skeleton" aria-hidden="true">
+              <div class="hero__shimmer"></div>
+            </div>
+            <img src="Images/Lyca%20profile.jpg" alt="Lyca Cavs Del Rosario" class="hero__photo" loading="eager" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__image reveal reveal-delay-1">
+               <img src="Images/Lyca%20profile.jpg" alt="Portrait of Lyca Cavs Del Rosario" class="about__photo" /> 
+          <div class="about__avatar" aria-hidden="true">
+            <span class="avatar__initials">LCDR</span>
+          </div>
+        </div>
+        <div class="about__content reveal reveal-delay-2">
+          <h2 class="section__title">About <span class="section__title-accent">Me</span></h2>
+          <p class="about__description">
+            I'm an aspiring developer focused on web development, problem-solving, and creating practical digital experiences.
+            I enjoy exploring new technologies and turning ideas into functional applications.
+          </p>
+          <div class="about__details">
+            <div class="detail">
+              <span class="detail__label">Role</span>
+              <span class="detail__value">Aspiring Full-Stack Developer</span>
+            </div>
+            <div class="detail">
+              <span class="detail__label">Focus</span>
+              <span class="detail__value">Web Development & UI/UX</span>
+            </div>
+            <div class="detail">
+              <span class="detail__label">Email</span>
+              <a href="mailto:lycacavite@gmail.com" class="detail__value detail__value--link">lycacavite@gmail.com</a>
+            </div>
+            <div class="detail">
+              <span class="detail__label">Location</span>
+              <span class="detail__value">Open to Remote</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <div class="reveal reveal-delay-1" style="text-align:center; max-width: 600px; margin: 0 auto 3rem;">
+          <h2 class="section__title">Technical <span class="section__title-accent">Skills</span></h2>
+          <p class="section__subtitle">Technologies I'm currently working with and learning.</p>
+        </div>
+        <div class="skills__grid">
+          <div class="skill-card reveal reveal-delay-2">
+            <span class="skill__badge">HTML5</span>
+          </div>
+          <div class="skill-card reveal reveal-delay-3">
+            <span class="skill__badge">CSS3</span>
+          </div>
+          <div class="skill-card reveal reveal-delay-1">
+            <span class="skill__badge">JavaScript</span>
+          </div>
+          <div class="skill-card reveal reveal-delay-2">
+            <span class="skill__badge">Git & GitHub</span>
+          </div>
+          <div class="skill-card reveal reveal-delay-3">
+            <span class="skill__badge">Responsive Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="reveal reveal-delay-1" style="text-align:center; max-width: 600px; margin: 0 auto 3rem;">
+          <h2 class="section__title">Featured <span class="section__title-accent">Projects</span></h2>
+          <p class="section__subtitle">Selected work I've built and am proud to share.</p>
+        </div>
+
+        <div class="projects__grid">
+ 
+            <div class="project__thumb">
+  <img
+    src="Images/portfolio-preview.png"
+    alt="Personal Developer Portfolio website preview"
+    loading="lazy"
+    class="project__image"
+  />
+</div>
+            <div class="project__content">
+              <span class="project__tag project__tag--category">Personal Project</span>
+              <h3 class="project__title">Personal Developer Portfolio</h3>
+              <p class="project__description">
+                A responsive personal portfolio website showcasing my introduction, technical skills,
+                projects, and contact information. Built from scratch with vanilla HTML, CSS, and JavaScript”
+                featuring smooth scroll animations, a mobile-friendly navigation, and a fully responsive layout.
+              </p>
+              <div class="project__tags">
+                <span class="project__tag">HTML5</span>
+                <span class="project__tag">CSS3</span>
+                <span class="project__tag">JavaScript</span>
+              </div>
+              <p class="project__note">No live demo or repository link yet — coming soon.</p>
+            </div>
+          </article>
+
+          <!--
+            Template for future projects â€” copy, paste, and fill in:
+
+            <article class="project-card reveal">
+              <div class="project__thumb">
+                <img src="assets/img/project-name.jpg" alt="Project Name preview" loading="lazy" />
+              </div>
+              <div class="project__content">
+                <span class="project__tag project__tag--category">Category</span>
+                <h3 class="project__title">Project Name</h3>
+                <p class="project__description">Short description of the project.</p>
+                <div class="project__tags">
+                  <span class="project__tag">HTML</span>
+                  <span class="project__tag">CSS</span>
+                  <span class="project__tag">JavaScript</span>
+                </div>
+                <a href="https://github.com/your-repo/project-name" class="project__link" target="_blank" rel="noopener noreferrer">View Code <span class="project__link-arrow">&#8594;</span></a>
+              </div>
+            </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Achievements -->
+    <section class="achievements" id="achievements">
+      <div class="container">
+        <div class="reveal reveal-delay-1" style="text-align:center; max-width: 600px; margin: 0 auto 3rem;">
+          <h2 class="section__title">Academic <span class="section__title-accent">Achievements</span></h2>
+          <p class="section__subtitle">Recognitions and achievements from my academic and learning journey.</p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="achievements__filters reveal reveal-delay-2" role="tablist" aria-label="Achievement categories">
+          <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="tools">Tools &amp; Workflow</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="backend">Backend</button>
+        </div>
+
+<!-- Achievements Grid -->
+        <div class="achievements__grid" id="achievements-grid">
+          <article class="achievement-card reveal reveal-delay-3" data-category="academics">
+            <div class="achievement__image">
+              <img src="Images/Certificate/certificate-web-development-fundamentals.jpg" alt="Academic Excellence Award plaque for Lyca C. Del Rosario" loading="lazy" />
+              <button class="achievement__zoom" aria-label="View full award" data-fullsrc="Images/Certificate/certificate-web-development-fundamentals.jpg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </button>
+            </div>
+            <div class="achievement__content">
+              <div class="achievement__badges">
+                <span class="achievement__category">Academics</span>
+                <span class="achievement__skill">Academic Excellence</span>
+                <span class="achievement__skill">SHS</span>
+              </div>
+              <h3 class="achievement__title">Academic Excellence Award</h3>
+              <p class="achievement__org">City Government of the Island Garden City of Samal</p>
+              <div class="achievement__meta">
+                <span class="achievement__date">March 2026</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal reveal-delay-3" data-category="academics">
+            <div class="achievement__image">
+              <img src="Images/Certificate/certificate-javascript-essentials.jpg" alt="Certificate of Recognition — With Honors, Grade 12 Rizal" loading="lazy" />
+              <button class="achievement__zoom" aria-label="View full certificate" data-fullsrc="Images/Certificate/certificate-javascript-essentials.jpg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </button>
+            </div>
+            <div class="achievement__content">
+              <div class="achievement__badges">
+                <span class="achievement__category">Academics</span>
+                <span class="achievement__skill">With Honors</span>
+                <span class="achievement__skill">Grade 12 - Rizal</span>
+                <span class="achievement__skill">Q1 SY 2025-2026</span>
+              </div>
+              <h3 class="achievement__title">Certificate of Recognition (With Honors)</h3>
+              <p class="achievement__org">Maximo A. Arellano National High School (DepEd Region XI)</p>
+              <div class="achievement__meta">
+                <span class="achievement__date">September 2025</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal reveal-delay-3" data-category="journalism">
+            <div class="achievement__image">
+              <img src="Images/Certificate/certificate-responsive-web-design.jpg" alt="2025 DSPC Certificate of Recognition — 3rd Place Pagsulat ng Kolumn" loading="lazy" />
+              <button class="achievement__zoom" aria-label="View full certificate" data-fullsrc="Images/Certificate/certificate-responsive-web-design.jpg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </button>
+            </div>
+            <div class="achievement__content">
+              <div class="achievement__badges">
+                <span class="achievement__category">Journalism</span>
+                <span class="achievement__skill">3rd Place</span>
+                <span class="achievement__skill">Pagsulat ng Kolumn</span>
+                <span class="achievement__skill">DSPC 2025</span>
+              </div>
+              <h3 class="achievement__title">2025 DSPC — Pagsulat ng Kolumn (3rd Place)</h3>
+              <p class="achievement__org">DepEd Division of Island Garden City of Samal</p>
+              <div class="achievement__meta">
+                <span class="achievement__date">December 2025</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal reveal-delay-3" data-category="leadership">
+            <div class="achievement__image">
+              <img src="Images/Certificate/certificate-git-github-basics.jpg" alt="Collection of academic, leadership, and journalism medals" loading="lazy" />
+              <button class="achievement__zoom" aria-label="View full medals collection" data-fullsrc="Images/Certificate/certificate-git-github-basics.jpg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              </button>
+            </div>
+            <div class="achievement__content">
+              <div class="achievement__badges">
+                <span class="achievement__category">Leadership &amp; Honors</span>
+                <span class="achievement__skill">Leadership Award</span>
+                <span class="achievement__skill">RSPC / DSPC</span>
+                <span class="achievement__skill">Medals</span>
+              </div>
+              <h3 class="achievement__title">Academic, Leadership &amp; Journalism Medals</h3>
+              <p class="achievement__org">DepEd &amp; Partner Organizations</p>
+              <div class="achievement__meta">
+                <span class="achievement__date">SY 2023–2026</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal for Certificate Viewing -->
+    <div class="lightbox" id="certificate-lightbox" role="dialog" aria-modal="true" aria-label="Certificate full view">
+      <div class="lightbox__backdrop" aria-hidden="true"></div>
+      <div class="lightbox__content">
+        <button class="lightbox__close" aria-label="Close certificate view">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <img class="lightbox__image" src="" alt="" />
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info reveal reveal-delay-1">
+          <h2 class="section__title">Get in <span class="section__title-accent">Touch</span></h2>
+          <p class="contact__description">
+            Have a question, an opportunity, or just want to say hi? My inbox is always open”
+            I'll get back to you as soon as I can.
+          </p>
+
+          <ul class="contact__list" role="list">
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <a href="mailto:lycacavite@gmail.com" class="contact__link">
+                <span class="contact__label">Email</span>
+                <span class="contact__value">lycacavite@gmail.com</span>
+              </a>
+            </li>
+
+            <li class="contact__item">
+  <span class="contact__icon" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+      <circle cx="12" cy="10" r="3"></circle>
+    </svg>
+  </span>
+  <span><span class="contact__label">Location</span><span class="contact__value">Open to Remote</span></span>
+</li>
+<li class="contact__item">
+  <span class="contact__icon" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+    </svg>
+  </span>
+  <a href="https://about-me-mich.netlify.app/" class="btn btn--outline" target="_blank" rel="noopener noreferrer" aria-label="Meet my boyfriend">
+    <span aria-hidden="true"></span>
+    <span>Meet My Boyfriend</span>
+  </a>
+</li>
+</ul>
+        </div>
+
+        <div class="contact__form-wrap reveal reveal-delay-2">
+          <form class="form" action="#" aria-label="Contact form">
+            <div class="form__group">
+              <label for="name" class="form__label">Name</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="Your name" required />
+            </div>
+            <div class="form__grid">
+              <div class="form__group">
+                <label for="email" class="form__label">Email</label>
+                <input type="email" id="email" name="email" class="form__input" placeholder="Your email" required />
+              </div>
+              <div class="form__group">
+                <label for="subject" class="form__label">Subject</label>
+                <label for="subject" class="sr-only" hidden></label>
+                <input type="text" id="subject" name="subject" class="form__input" placeholder="Subject" />
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="message" class="form__label">Message</label>
+              <textarea id="message" name="message" class="form__textarea" placeholder="Your message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary form__submit">Send Message</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+   
+    <div class="container footer__inner">
+      
+      <p class="footer__brand">        <span class="footer__brand-dot">   </span></p>
+      <ul class="footer__social" role="list" aria-label="Social links">
+        <!--
+        <li><a href="#" class="footer__social-link" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.8m0 0L9.6 12.9m0 0L4.9 16.7m0 0L8.6 5m4.7 15.2m4.7 1.5L19 10m0 0L13.3 7.9M12 18l-2.3-2.3m9.1 3.5c-2.6 0-4.8-2-5.6-3.8M4.5 4.5l3 3m5.8 3.6c0 1.6 1.3 2.9 2.9 2.9m0 0c1.6 0 2.9-1.3 2.9-2.9m0-2.9c0-1.6-1.3-2.9-2.9-2.9m0 0c-1.6 0-2.9 1.3-2.9 2.9m15.1 0c0 2.7-2.2 5-5 5m0 0c-2.7 0-5-2.2-5-5m0 0c0-2.7 2.2-5 5-5m0 0c2.7 0 5 2.2 5 5z"></path></svg></a></li>
+        <li><a href="#" class="footer__social-link" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9" rx="2" ry="2"></rect><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"></circle></svg></a></li>
+        <li><a href="#" class="footer__social-link" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a></li>
+        <li><a href="#" class="footer__social-link" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a></li>
+      -->
+      </ul>
+
+      <p class="footer__copyright">
+        &copy; <span id="year">2026</span> Lyca Cavs Del Rosario. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="Script.js"></script>
+</body>
+</html>
+
+
