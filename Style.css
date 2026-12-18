@@ -1456,9 +1456,11 @@ img {
     padding: 1.5rem;
   }
 
-  .container {
-    padding: 0 1rem;
+  .filter-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
   }
+
 
   .hero__badge {
     font-size: 0.8rem;
@@ -2048,7 +2050,67 @@ img {
   transform: translateY(0);
 }
 
-/* Category Filters - reuse filter-btn styles */
+/* Category Filters */
+.achievements__filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.filter-btn {
+  min-height: 44px;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 50px;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.filter-btn:hover {
+  color: var(--color-text);
+  border-color: var(--color-accent);
+}
+
+.filter-btn.active {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.filter-btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+  .achievements__filters {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 0.5rem;
+    margin: 0 0 1.75rem;
+    padding: 0.25rem 0.125rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+  }
+
+  .achievements__filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-btn {
+    flex-shrink: 0;
+    scroll-snap-align: start;
+  }
+}
 
 @keyframes zoom-in {
   from { opacity: 0; transform: scale(0.95); }
@@ -2172,6 +2234,45 @@ img {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.form__grid .form__group {
+  margin-bottom: 0;
+}
+
+.contact__detail {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.skill-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .contact__item {
+    align-items: flex-start;
+  }
+
+  .contact__icon {
+    margin-top: 0.15rem;
+  }
+
+  .contact__link,
+  .contact__detail {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.125rem;
+    word-break: break-word;
+  }
+
+  .form__input,
+  .form__textarea {
+    font-size: 16px;
+  }
 }
 
 @media (max-width: 600px) {
@@ -2240,3 +2341,7 @@ img {
   }
 }
 
+
+.hero {
+  overflow-x: clip;
+}
